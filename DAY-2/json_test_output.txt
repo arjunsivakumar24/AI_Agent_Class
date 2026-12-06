@@ -1,0 +1,14 @@
+=== JSON Template Test ===
+Ticket 1: Valid JSON=True | Raw={"category": "Billing"}
+Ticket 2: Valid JSON=True | Raw={"category": "Technical"}
+Ticket 3: Valid JSON=True | Raw={"category": "Account"}
+Ticket 4: Valid JSON=True | Raw={"category": "Billing"}
+Ticket 5: Valid JSON=True | Raw={"category": "Account"}
+Ticket 6: Valid JSON=True | Raw={"category": "Technical"}
+Ticket 7: Valid JSON=True | Raw={"category": "Billing"}
+Ticket 8: Valid JSON=True | Raw={"category": "Account"}
+Ticket 9: Valid JSON=True | Raw={"category": "Technical"}
+Ticket 10: Valid JSON=True | Raw={"category": "Billing"}
+Ticket 11: Valid JSON=True | Raw={"category": "Account"}
+
+Valid JSON Score: 11/11

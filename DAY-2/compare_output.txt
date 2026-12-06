@@ -1,0 +1,27 @@
+=== Zero-Shot ===
+Ticket 1: Expected=Billing | Got=Billing | Match=True
+Ticket 2: Expected=Technical | Got=Technical | Match=True
+Ticket 3: Expected=Account | Got=Account | Match=True
+Ticket 4: Expected=Billing | Got=Billing | Match=True
+Ticket 5: Expected=Account | Got=Technical | Match=False
+Ticket 6: Expected=Technical | Got=Technical | Match=True
+Ticket 7: Expected=Billing | Got=Billing | Match=True
+Ticket 8: Expected=Account | Got=Account | Match=True
+Ticket 9: Expected=Technical | Got=Technical | Match=True
+Ticket 10: Expected=Billing | Got=Account | Match=False
+Ticket 11: Expected=Account | Got=Account | Match=True
+Zero-Shot Routing Score: 9/11
+
+=== Few-Shot ===
+Ticket 1: Expected=Billing | Got=Billing | Match=True
+Ticket 2: Expected=Technical | Got=Technical | Match=True
+Ticket 3: Expected=Account | Got=Account | Match=True
+Ticket 4: Expected=Billing | Got=Billing | Match=True
+Ticket 5: Expected=Account | Got=Account | Match=True
+Ticket 6: Expected=Technical | Got=Technical | Match=True
+Ticket 7: Expected=Billing | Got=Billing | Match=True
+Ticket 8: Expected=Account | Got=Account | Match=True
+Ticket 9: Expected=Technical | Got=Technical | Match=True
+Ticket 10: Expected=Billing | Got=Account | Match=False
+Ticket 11: Expected=Account | Got=Account | Match=True
+Few-Shot Routing Score: 10/11

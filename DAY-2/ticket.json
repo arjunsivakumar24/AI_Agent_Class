@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "text": "I was charged twice for my monthly subscription.",
+    "label": "Billing"
+  },
+  {
+    "id": 2,
+    "text": "The app crashes every time I click Export PDF.",
+    "label": "Technical"
+  },
+  {
+    "id": 3,
+    "text": "How do I change my account email address?",
+    "label": "Account"
+  },
+  {
+    "id": 4,
+    "text": "My promo code didn't apply at checkout.",
+    "label": "Billing"
+  },
+  {
+    "id": 5,
+    "text": "Two-factor authentication SMS is not arriving.",
+    "label": "Account"
+  },
+  {
+    "id": 6,
+    "text": "Images fail to upload when using Safari on macOS.",
+    "label": "Technical"
+  },
+  {
+    "id": 7,
+    "text": "Can I download an invoice with my company VAT number?",
+    "label": "Billing"
+  },
+  {
+    "id": 8,
+    "text": "I forgot my password and the reset link expired.",
+    "label": "Account"
+  },
+  {
+    "id": 9,
+    "text": "Dashboard widgets are stuck on a loading spinner.",
+    "label": "Technical"
+  },
+  {
+    "id": 10,
+    "text": "I canceled my plan yesterday, why is it still showing as active?",
+    "label": "Billing"
+  },
+  {
+    "id": 11,
+    "text": "How can I transfer workspace ownership to a teammate?",
+    "label": "Account"
+  }
+]
