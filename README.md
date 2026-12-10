@@ -1,6 +1,6 @@
 # AI Agent Class
 
-Hands-on exercises covering LLM API fundamentals, local model hosting with Ollama, prompt engineering (zero-shot vs. few-shot), and structured JSON output validation.
+Hands-on exercises covering LLM API fundamentals, local model hosting with Ollama, prompt engineering (zero-shot vs. few-shot), structured JSON output validation, Retrieval-Augmented Generation (RAG), and Tool Calling with the Model Context Protocol (MCP).
 
 ---
 
@@ -28,6 +28,10 @@ ai_agent_class/
 │   ├── json_test.py
 │   ├── json_test_output.txt
 │   └── ticket.json
+├── DAY-3/
+│   └── R-A-G.ipynb
+├── DAY-4/
+│   └── Tool-calling--MCP.ipynb
 ├── src/
 │   └── ai_agent_class/
 │       └── __init__.py
@@ -118,3 +122,31 @@ Day 2 applies LLMs to a practical **support ticket routing** task, comparing pro
 python DAY-2\compare.py
 python DAY-2\json_test.py
 ```
+
+---
+
+## DAY-3: Retrieval-Augmented Generation (RAG)
+
+Day 3 explores how to ground LLM responses in external policy documents using a Jupyter/Kaggle notebook (`Qwen/Qwen2.5-3B-Instruct` on GPU or `1.5B` on CPU, plus `sentence-transformers/all-MiniLM-L6-v2` embeddings).
+
+| File | What the Notebook Does | Concept Covered |
+| :--- | :--- | :--- |
+| `R-A-G.ipynb` | Compares ungrounded **No-RAG** answers against grounded responses using AcmeCloud support policies (`POL-01`–`POL-05`). Covers policy chunking, keyword-overlap vs. MiniLM cosine-similarity vector retrieval, grounded prompting with citations, a `TOP_K` (1, 2, 3) student lab, and context-dilution effects. | **Retrieval-Augmented Generation (RAG), Chunking, Semantic Embeddings vs. Keyword Search, Grounding & `top-k` Tuning** |
+
+### Running Day 3 Notebook
+- Open `DAY-3/R-A-G.ipynb` in Jupyter or Kaggle (GPU with internet enabled recommended for downloading `Qwen2.5-3B-Instruct` and `all-MiniLM-L6-v2`).
+- Requires `torch`, `transformers`, and `sentence-transformers`.
+
+---
+
+## DAY-4: Tool Calling & Model Context Protocol (MCP)
+
+Day 4 shows how to give an LLM access to live data and external actions—first via direct function calling, then through a standardized **Model Context Protocol (MCP)** client-server architecture.
+
+| File | What the Notebook Does | Concept Covered |
+| :--- | :--- | :--- |
+| `Tool-calling--MCP.ipynb` | Builds an AcmeCloud support assistant using local Qwen + generated `acme_data.py` and `acme_server.py`. Implements `<tool_call>` parsing/validation, an async stdio MCP client (`connect()`, `list_tools()`, `call_tool()`), MCP resources & prompts, and a host `READ_ONLY` permission policy that blocks unauthorized actions like `unlock_account`. | **LLM Tool/Function Calling, Model Context Protocol (MCP) Discovery & Execution, MCP Resources/Prompts, and Host Authorization Policies** |
+
+### Running Day 4 Notebook
+- Open `DAY-4/Tool-calling--MCP.ipynb` in Jupyter or Kaggle (the first cell installs `mcp[cli]` via `%pip install -q --upgrade "mcp[cli]"`).
+- Run cells in order so `acme_data.py` and `acme_server.py` are created before launching the MCP client session.
