@@ -1,4 +1,4 @@
-1.C:\Users\arjun>ollama --version
+1.C:\Users\arjun>ollama --v
 ollama version is 0.17.7
 
 2.
