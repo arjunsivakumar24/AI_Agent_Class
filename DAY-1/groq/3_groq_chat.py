@@ -34,4 +34,5 @@ turn_3 = chat.prompt(
     "give me a information about gce erode ",
     system = tutor_rule,
 
+
 )
