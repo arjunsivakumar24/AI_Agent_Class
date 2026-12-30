@@ -1,15 +1,15 @@
-1.C:\Users\boja6>ollama --version
+1.C:\Users\arjun>ollama --version
 ollama version is 0.17.7
 
 2.
-C:\Users\boja6>ollama list
+C:\Users\arjun>ollama list
 NAME                        ID              SIZE      MODIFIED
 llama3:latest               365c0bd3c000    4.7 GB    8 months ago
 qwen3-coder:480b-cloud      e30e45586389    -         8 months ago
 gpt-oss:120b-cloud          569662207105    -         8 months ago
 deepseek-v3.1:671b-cloud    d3749919e45f    -         8 months ago
 
-C:\Users\boja6>ollama run llama3
+C:\Users\arjun>ollama run llama3
 
 3.>>> Explain how an API works in 3 bullet points
 Here's how an API works in 3 bullet points:
@@ -29,7 +29,7 @@ to the user, or perform other actions.
 
 4.>>> /bye
 
-C:\Users\boja6>ollama run llama3 "Write a short Python function to check if a number is prime."
+C:\Users\arjun>ollama run llama3 "Write a short Python function to check if a number is prime."
 Here is a short Python function to check if a number is prime:
 ```
 def is_prime(n):
